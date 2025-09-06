@@ -13,7 +13,6 @@ namespace F1DriversApp.Controllers
             _service = service;
         }
 
-        // Lista de conductores con paginación
         public async Task<IActionResult> Index(int page = 1, int limit = 10)
         {
             int offset = (page - 1) * limit;
@@ -21,12 +20,12 @@ namespace F1DriversApp.Controllers
 
             ViewBag.Page = page;
             ViewBag.Limit = limit;
-            ViewBag.Total = 30; // según tu JSON, total de drivers
+            ViewBag.Total = 30; 
 
             return View(list);
         }
 
-        // Detalles de un conductor
+        
         public async Task<IActionResult> Details(string id)
         {
             var driver = await _service.GetDriverDetailAsync(id);

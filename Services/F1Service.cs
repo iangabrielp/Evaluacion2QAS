@@ -14,6 +14,7 @@ namespace F1DriversApp.Services
             _http = http;
         }
 
+        
         public async Task<List<DriverViewModel>> GetDriversAsync(int offset = 0, int limit = 10)
         {
             var url = $"{BaseUrl}?limit={limit}&offset={offset}";
@@ -35,23 +36,32 @@ namespace F1DriversApp.Services
             return list;
         }
 
+       
         public async Task<DriverDetailViewModel?> GetDriverDetailAsync(string driverId)
         {
             if (string.IsNullOrWhiteSpace(driverId)) return null;
 
-            var resp = await _http.GetStringAsync($"{BaseUrl}/{driverId}");
+            var resp = await _http.GetStringAsync($"{BaseUrl}?limit=30&offset=0");
             var json = JsonDocument.Parse(resp);
+
+            var driver = json.RootElement
+                             .GetProperty("drivers")
+                             .EnumerateArray()
+                             .FirstOrDefault(d =>
+                                 d.GetProperty("driverId").GetString()?.Equals(driverId, StringComparison.OrdinalIgnoreCase) == true);
+
+            if (driver.ValueKind == JsonValueKind.Undefined) return null;
 
             return new DriverDetailViewModel
             {
-                DriverId = json.RootElement.GetProperty("driverId").GetString() ?? "",
-                Name = json.RootElement.GetProperty("name").GetString() ?? "",
-                Surname = json.RootElement.GetProperty("surname").GetString() ?? "",
-                Nationality = json.RootElement.GetProperty("nationality").GetString() ?? "",
-                Birthday = json.RootElement.GetProperty("birthday").GetString() ?? "",
-                UrlWiki = json.RootElement.GetProperty("url").GetString() ?? "",
-                Number = json.RootElement.TryGetProperty("number", out var n) ? n.GetString() : null,
-                ShortName = json.RootElement.TryGetProperty("shortName", out var s) ? s.GetString() : null
+                DriverId = driver.GetProperty("driverId").GetString() ?? "",
+                Name = driver.GetProperty("name").GetString() ?? "",
+                Surname = driver.GetProperty("surname").GetString() ?? "",
+                Nationality = driver.GetProperty("nationality").GetString() ?? "",
+                Birthday = driver.GetProperty("birthday").GetString() ?? "",
+                UrlWiki = driver.GetProperty("url").GetString() ?? "",
+                Number = driver.TryGetProperty("number", out var n) ? n.GetString() : null,
+                ShortName = driver.TryGetProperty("shortName", out var s) ? s.GetString() : null
             };
         }
     }

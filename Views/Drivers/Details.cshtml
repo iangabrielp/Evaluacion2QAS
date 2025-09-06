@@ -1,18 +1,49 @@
 ﻿@model F1DriversApp.Models.DriverDetailViewModel
 
 @{
-    ViewData["Title"] = "Detalles de " + Model.Name;
+    ViewData["Title"] = "Detalles de " + (Model?.Name ?? "Conductor");
 }
 
 <div class="container mt-5">
-    <div class="card text-white bg-dark shadow-lg border border-warning p-4">
-        <h2 class="text-warning">@Model.Name @Model.Surname</h2>
-        <p><strong>Nacionalidad:</strong> @Model.Nationality</p>
-        <p><strong>Fecha de nacimiento:</strong> @Model.Birthday</p>
-        <p><strong>Número:</strong> @(Model.Number ?? "N/A")</p>
-        <p><strong>Nombre corto:</strong> @(Model.ShortName ?? "N/A")</p>
-        <p><strong>Wiki:</strong> <a href="@Model.UrlWiki" target="_blank" class="text-info">Ver más</a></p>
+    <div class="card shadow rounded-4">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">@Model.Name @Model.Surname</h3>
+        </div>
 
-        <a asp-action="Index" class="btn btn-outline-warning mt-3">⬅️ Regresar a la lista</a>
+        <div class="card-body">
+            <div class="row gy-2">
+                <div class="col-md-6">
+                    <p><strong>Nacionalidad:</strong> <span class="text-muted">@((string.IsNullOrWhiteSpace(Model.Nationality) || Model.Nationality == "N/A") ? "N/A" : Model.Nationality)</span></p>
+                </div>
+                <div class="col-md-6">
+                    <p><strong>Fecha de nacimiento:</strong> <span class="text-muted">@((string.IsNullOrWhiteSpace(Model.Birthday) || Model.Birthday == "N/A") ? "N/A" : Model.Birthday)</span></p>
+                </div>
+
+                <div class="col-md-6">
+                    <p><strong>Número:</strong> <span class="text-muted">@((string.IsNullOrWhiteSpace(Model.Number) ? "N/A" : Model.Number))</span></p>
+                </div>
+                <div class="col-md-6">
+                    <p><strong>Nombre corto:</strong> <span class="text-muted">@((string.IsNullOrWhiteSpace(Model.ShortName) ? "N/A" : Model.ShortName))</span></p>
+                </div>
+
+                <div class="col-12 mt-2">
+                    <p>
+                        <strong>Wiki:</strong>
+                        @if (!string.IsNullOrWhiteSpace(Model.UrlWiki))
+                        {
+                            <a href="@Model.UrlWiki" target="_blank" class="btn btn-sm btn-outline-primary ms-2">Ver en Wikipedia</a>
+                        }
+                        else
+                        {
+                            <span class="text-muted ms-2">N/A</span>
+                        }
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer text-end">
+            <a asp-action="Index" class="btn btn-secondary">⬅️ Volver a la lista</a>
+        </div>
     </div>
 </div>
