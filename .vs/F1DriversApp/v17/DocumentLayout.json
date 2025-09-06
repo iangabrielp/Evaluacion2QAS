@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\controllers\\driverscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:controllers\\driverscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\services\\f1service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:services\\f1service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\models\\driverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:models\\driverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\views\\drivers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:views\\drivers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\views\\drivers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:views\\drivers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|c:\\users\\usuario\\source\\repos\\f1driversapp\\models\\driverdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC243D58-A9C6-48FE-8943-C76A54F3A6CB}|F1DriversApp.csproj|solutionrelative:models\\driverdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Views\\Drivers\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Drivers\\Details.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Views\\Drivers\\Details.cshtml",
+              "RelativeToolTip": "Views\\Drivers\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T00:15:30.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Views\\Drivers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Drivers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Views\\Drivers\\Index.cshtml",
+              "RelativeToolTip": "Views\\Drivers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T00:14:44.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T00:12:03.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DriversController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Controllers\\DriversController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DriversController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Controllers\\DriversController.cs",
+              "RelativeToolTip": "Controllers\\DriversController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T00:10:57.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "F1Service.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Services\\F1Service.cs",
+              "RelativeDocumentMoniker": "Services\\F1Service.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Services\\F1Service.cs",
+              "RelativeToolTip": "Services\\F1Service.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T00:09:50.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DriverDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Models\\DriverDetailViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\DriverDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Models\\DriverDetailViewModel.cs",
+              "RelativeToolTip": "Models\\DriverDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T23:46:40.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DriverViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Models\\DriverViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\DriverViewModel.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\F1DriversApp\\Models\\DriverViewModel.cs",
+              "RelativeToolTip": "Models\\DriverViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T23:44:42.794Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

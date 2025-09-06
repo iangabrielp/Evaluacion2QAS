@@ -1,0 +1,47 @@
+﻿@model IEnumerable<F1DriversApp.Models.DriverViewModel>
+
+@{
+    ViewData["Title"] = "Drivers F1";
+    int page = ViewBag.Page ?? 1;
+    int limit = ViewBag.Limit ?? 10;
+    int total = ViewBag.Total ?? 0;
+    int totalPages = (int)Math.Ceiling((double)total / limit);
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center text-warning">🏎️ Lista de Conductores F1</h2>
+    <div class="row">
+        @foreach (var d in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card bg-dark text-light shadow border border-warning p-3">
+                    <h5 class="card-title text-info">@d.Name @d.Surname</h5>
+                    <p class="card-text">Nacionalidad: @d.Nationality</p>
+                    <a asp-action="Details" asp-route-id="@d.DriverId" class="btn btn-outline-warning">
+                        🔍 Ver detalles
+                    </a>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Paginación -->
+    <nav aria-label="Page navigation" class="mt-4">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(page <= 1 ? "disabled" : "")">
+                <a class="page-link" asp-action="Index" asp-route-page="@(page - 1)" asp-route-limit="@limit">&laquo; Anterior</a>
+            </li>
+
+            @for (int i = Math.Max(1, page - 2); i <= Math.Min(totalPages, page + 2); i++)
+            {
+                <li class="page-item @(i == page ? "active" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-page="@i" asp-route-limit="@limit">@i</a>
+                </li>
+            }
+
+            <li class="page-item @(page >= totalPages ? "disabled" : "")">
+                <a class="page-link" asp-action="Index" asp-route-page="@(page + 1)" asp-route-limit="@limit">Siguiente &raquo;</a>
+            </li>
+        </ul>
+    </nav>
+</div>
